@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796384217790,
+      "tag": "0000_left_nicolaos",
+      "breakpoints": true
+    }
+  ]
+}
